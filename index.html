@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090b">
+  <meta name="description" content="Find, preview, copy and download .gitignore templates for languages, frameworks and tools.">
+  <title>Gitignore Generator — Find the right .gitignore</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath fill='%2308090b' d='M0 0h40v40H0z'/%3E%3Cpath d='M9 10h22M9 20h22M9 30h14' stroke='%237ce7c4' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Gitignore Generator home"><span class="brand-mark">G</span><span>GITIGNORE<span class="muted">.DEV</span></span></a>
+      <nav class="topnav" aria-label="Main navigation"><a href="#templates">Templates</a><a href="https://github.com/zskbot/gitignore" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a></nav>
+      <a class="top-action" href="#templates">Browse templates <span aria-hidden="true">→</span></a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow"><span class="pulse"></span> OPEN SOURCE TEMPLATE LIBRARY</div>
+        <h1>Keep the noise<br><span>out of your repo.</span></h1>
+        <p class="hero-copy">Find the right <code>.gitignore</code> for your language, framework or tool. Preview it, copy it, or download it in seconds.</p>
+        <a class="hero-link" href="#templates">Explore templates <span aria-hidden="true">↓</span></a>
+        <div class="hero-meta"><span>COMMUNITY TEMPLATES</span><span>·</span><span>FREE & OPEN SOURCE</span><span>·</span><span>NO SIGN-UP</span></div>
+      </section>
+
+      <section class="workspace" id="templates" aria-label="Template browser">
+        <div class="section-head">
+          <div><div class="eyebrow">01 / TEMPLATE EXPLORER</div><h2>Find your stack.</h2></div>
+          <div class="template-count" id="template-count">Loading templates…</div>
+        </div>
+        <div class="browser">
+          <aside class="catalog">
+            <label class="search-wrap" for="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search language or framework…" autocomplete="off"><kbd>/</kbd></label>
+            <div class="filter-row"><span>FILTER BY</span><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="language">Languages</button><button class="filter" data-filter="framework">Frameworks</button><button class="filter" data-filter="tools">Tools</button></div>
+            <div class="catalog-label"><span>AVAILABLE TEMPLATES</span><span id="visible-count">—</span></div>
+            <div class="template-list" id="template-list" role="listbox" aria-label="Available gitignore templates"><div class="loading">Loading template index…</div></div>
+            <div class="catalog-foot">SOURCE <a href="https://github.com/github/gitignore" target="_blank" rel="noreferrer">GITHUB / GITIGNORE ↗</a></div>
+          </aside>
+
+          <section class="preview" aria-label="Selected template preview">
+            <div class="preview-head">
+              <div class="file-title"><span class="file-icon">▤</span><div><strong id="selected-name">Select a template</strong><small id="selected-meta">Choose an item from the library</small></div></div>
+              <div class="file-actions"><button id="copy-btn" class="button secondary" disabled><span aria-hidden="true">▣</span> Copy</button><button id="download-btn" class="button primary" disabled><span aria-hidden="true">↓</span> Download</button></div>
+            </div>
+            <div class="code-toolbar"><span>PREVIEW <span class="code-dot"></span> .GITIGNORE</span><span id="line-count">0 LINES</span></div>
+            <pre class="code-view" aria-label="Template contents"><code id="code-content"># Select a template to inspect its contents.
+#
+# Search by language, framework or development tool.</code></pre>
+            <div class="preview-foot"><span id="preview-status">READY WHEN YOU ARE</span><span>PLAIN TEXT · UTF-8</span></div>
+          </section>
+        </div>
+      </section>
+
+      <section class="how">
+        <div class="eyebrow">02 / SIMPLE WORKFLOW</div>
+        <div class="steps">
+          <article><span>01</span><h3>Search</h3><p>Find a template by language, framework or tool.</p></article>
+          <article><span>02</span><h3>Review</h3><p>Inspect every ignore rule before adding it to your project.</p></article>
+          <article><span>03</span><h3>Use it</h3><p>Copy the contents or download a ready-to-use <code>.gitignore</code>.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer><a class="brand" href="./"><span class="brand-mark">G</span><span>GITIGNORE<span class="muted">.DEV</span></span></a><span>Built for cleaner repositories.</span><a href="https://github.com/zskbot/gitignore" target="_blank" rel="noreferrer">Contribute on GitHub ↗</a></footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
