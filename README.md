@@ -35,6 +35,8 @@ Static hosting configuration:
 
 For review, deploy `feat/gitignore-generator-preview` as a Preview deployment. Do not promote it to Production before review.
 
+For GitHub Pages, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**. The workflow validates pull requests but deploys the public site only from `master`.
+
 ## Contributing
 
 1. Fork the repository.
